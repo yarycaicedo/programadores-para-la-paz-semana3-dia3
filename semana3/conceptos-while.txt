@@ -1,47 +1,36 @@
 Conceptos básicos de while – Semana 3 Día 3
-
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Yary Caicedo
+Fecha: 30/04/2026
+Nombre de la rama: yary_caicedo
 
 Responde con tus propias palabras.
 
 1. ¿Qué significa repetir instrucciones en programación?
-
-Respuesta:
+Respuesta: Significa ejecutar el mismo bloque de código varias veces de forma automática hasta que se cumpla una condición de parada.
 
 2. ¿Qué es un ciclo while?
-
-Respuesta:
+Respuesta: Es una estructura que repite un bloque de instrucciones mientras una condición sea verdadera.
 
 3. ¿Qué significa la condición dentro de un while?
-
-Respuesta:
+Respuesta: Es la expresión que se evalúa antes de cada repetición. Si es verdadera el ciclo continúa, si es falsa el ciclo se detiene.
 
 4. ¿Por qué es importante cambiar una variable dentro del while?
-
-Respuesta:
+Respuesta: Porque si la variable no cambia, la condición siempre será verdadera y el ciclo nunca terminará, causando un ciclo infinito.
 
 5. ¿Qué es un ciclo infinito?
-
-Respuesta:
+Respuesta: Es un ciclo que nunca termina porque su condición siempre es verdadera. Puede bloquear o congelar el programa.
 
 6. ¿Qué hace el comando npm run practicar?
-
-Respuesta:
+Respuesta: Ejecuta el archivo ciclo-while.js usando el script definido en package.json con el nombre practicar.
 
 7. ¿Dónde está definido el comando practicar?
-
-Respuesta:
+Respuesta: Está definido en el archivo package.json dentro de la sección scripts.
 
 8. ¿Qué diferencia hay entre node archivo.js y npm run practicar?
-
-Respuesta:
+Respuesta: node archivo.js ejecuta directamente un archivo JavaScript, mientras que npm run practicar ejecuta un script con nombre definido en package.json.
 
 9. ¿Cómo puede servir un while para revisar varias fuentes de información?
-
-Respuesta:
+Respuesta: Permite revisar cada fuente una por una de forma automática hasta haber revisado todas, asegurando que ninguna quede sin verificar.
 
 10. ¿Cómo puede relacionarse un ciclo con el seguimiento de propuestas comunitarias?
-
-Respuesta:
+Respuesta: Un ciclo puede usarse para hacer seguimiento semana a semana de las propuestas atendidas, acumulando resultados y mostrando el avance del proceso comunitario.
